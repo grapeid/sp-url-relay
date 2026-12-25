@@ -9,7 +9,7 @@ go 1.26.11
 
 require (
 	github.com/LF-Decentralized-Trust-labs/identity-bot/identity-agent-core/relayproto v0.0.0
-	github.com/grapeid/keri-go v0.5.1-0.20261108070129-11308439ee52
+	github.com/grapeid/keri-go v0.5.1-0.20261225160757-2374f66c84dd
 	github.com/grapeid/sp-url-relay v0.0.0
 	github.com/mr-tron/base58 v1.2.0
 	identity-agent-core v0.0.0
