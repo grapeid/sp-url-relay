@@ -6,7 +6,7 @@ require (
 	github.com/LF-Decentralized-Trust-labs/identity-bot/identity-agent-core/relayproto v0.0.0-20261112063330-2b4645820ff9
 	github.com/go-acme/lego/v4 v4.35.2
 	github.com/gorilla/websocket v1.5.3
-	github.com/grapeid/keri-go v0.5.1-0.20261108070129-11308439ee52
+	github.com/grapeid/keri-go v0.5.1-0.20261225160757-2374f66c84dd
 	github.com/pires/go-proxyproto v0.16.0
 	golang.org/x/crypto v0.59.0
 	modernc.org/sqlite v1.46.1
